@@ -176,12 +176,14 @@ nav a:hover
 
 .top-container 
 	{
-	background-color: #131921;
+        height: 140px;
+        background-image: url('../img/logo_filler.png');
   	text-align: center;
 	}
 
 @media only screen and (max-width : 40em) 
  	{
+        /*
 	#headerimage
 		{
 		display: block;
@@ -189,7 +191,7 @@ nav a:hover
 		margin-right: auto;
 		height: 100px;
  		}
-
+        */
 	.home-banner-photo-left
 		{
 		width: 100%;
